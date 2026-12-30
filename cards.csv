@@ -1,0 +1,79 @@
+name,number,suit,file,meaning
+The Fool,0,Major Arcana,cards/the-fool.png,https://divinate.app/tarot-card-meanings/the-fool/
+The Magician,1,Major Arcana,cards/the-magician.png,https://divinate.app/tarot-card-meanings/the-magician/
+The High Priestess,2,Major Arcana,cards/the-high-priestess.png,https://divinate.app/tarot-card-meanings/the-high-priestess/
+The Empress,3,Major Arcana,cards/the-empress.png,https://divinate.app/tarot-card-meanings/the-empress/
+The Emperor,4,Major Arcana,cards/the-emperor.png,https://divinate.app/tarot-card-meanings/the-emperor/
+The Hierophant,5,Major Arcana,cards/the-hierophant.png,https://divinate.app/tarot-card-meanings/the-hierophant/
+The Lovers,6,Major Arcana,cards/the-lovers.png,https://divinate.app/tarot-card-meanings/the-lovers/
+The Chariot,7,Major Arcana,cards/the-chariot.png,https://divinate.app/tarot-card-meanings/the-chariot/
+Strength,8,Major Arcana,cards/strength.png,https://divinate.app/tarot-card-meanings/strength/
+The Hermit,9,Major Arcana,cards/the-hermit.png,https://divinate.app/tarot-card-meanings/the-hermit/
+Wheel of Fortune,10,Major Arcana,cards/wheel-of-fortune.png,https://divinate.app/tarot-card-meanings/wheel-of-fortune/
+Justice,11,Major Arcana,cards/justice.png,https://divinate.app/tarot-card-meanings/justice/
+The Hanged Man,12,Major Arcana,cards/the-hanged-man.png,https://divinate.app/tarot-card-meanings/the-hanged-man/
+Death,13,Major Arcana,cards/death.png,https://divinate.app/tarot-card-meanings/death/
+Temperance,14,Major Arcana,cards/temperance.png,https://divinate.app/tarot-card-meanings/temperance/
+The Devil,15,Major Arcana,cards/the-devil.png,https://divinate.app/tarot-card-meanings/the-devil/
+The Tower,16,Major Arcana,cards/the-tower.png,https://divinate.app/tarot-card-meanings/the-tower/
+The Star,17,Major Arcana,cards/the-star.png,https://divinate.app/tarot-card-meanings/the-star/
+The Moon,18,Major Arcana,cards/the-moon.png,https://divinate.app/tarot-card-meanings/the-moon/
+The Sun,19,Major Arcana,cards/the-sun.png,https://divinate.app/tarot-card-meanings/the-sun/
+Judgement,20,Major Arcana,cards/judgement.png,https://divinate.app/tarot-card-meanings/judgement/
+The World,21,Major Arcana,cards/the-world.png,https://divinate.app/tarot-card-meanings/the-world/
+Ace of Wands,1,Wands,cards/ace-of-wands.png,https://divinate.app/tarot-card-meanings/ace-of-wands/
+Two of Wands,2,Wands,cards/two-of-wands.png,https://divinate.app/tarot-card-meanings/two-of-wands/
+Three of Wands,3,Wands,cards/three-of-wands.png,https://divinate.app/tarot-card-meanings/three-of-wands/
+Four of Wands,4,Wands,cards/four-of-wands.png,https://divinate.app/tarot-card-meanings/four-of-wands/
+Five of Wands,5,Wands,cards/five-of-wands.png,https://divinate.app/tarot-card-meanings/five-of-wands/
+Six of Wands,6,Wands,cards/six-of-wands.png,https://divinate.app/tarot-card-meanings/six-of-wands/
+Seven of Wands,7,Wands,cards/seven-of-wands.png,https://divinate.app/tarot-card-meanings/seven-of-wands/
+Eight of Wands,8,Wands,cards/eight-of-wands.png,https://divinate.app/tarot-card-meanings/eight-of-wands/
+Nine of Wands,9,Wands,cards/nine-of-wands.png,https://divinate.app/tarot-card-meanings/nine-of-wands/
+Ten of Wands,10,Wands,cards/ten-of-wands.png,https://divinate.app/tarot-card-meanings/ten-of-wands/
+Page of Wands,11,Wands,cards/page-of-wands.png,https://divinate.app/tarot-card-meanings/page-of-wands/
+Knight of Wands,12,Wands,cards/knight-of-wands.png,https://divinate.app/tarot-card-meanings/knight-of-wands/
+Queen of Wands,13,Wands,cards/queen-of-wands.png,https://divinate.app/tarot-card-meanings/queen-of-wands/
+King of Wands,14,Wands,cards/king-of-wands.png,https://divinate.app/tarot-card-meanings/king-of-wands/
+Ace of Cups,1,Cups,cards/ace-of-cups.png,https://divinate.app/tarot-card-meanings/ace-of-cups/
+Two of Cups,2,Cups,cards/two-of-cups.png,https://divinate.app/tarot-card-meanings/two-of-cups/
+Three of Cups,3,Cups,cards/three-of-cups.png,https://divinate.app/tarot-card-meanings/three-of-cups/
+Four of Cups,4,Cups,cards/four-of-cups.png,https://divinate.app/tarot-card-meanings/four-of-cups/
+Five of Cups,5,Cups,cards/five-of-cups.png,https://divinate.app/tarot-card-meanings/five-of-cups/
+Six of Cups,6,Cups,cards/six-of-cups.png,https://divinate.app/tarot-card-meanings/six-of-cups/
+Seven of Cups,7,Cups,cards/seven-of-cups.png,https://divinate.app/tarot-card-meanings/seven-of-cups/
+Eight of Cups,8,Cups,cards/eight-of-cups.png,https://divinate.app/tarot-card-meanings/eight-of-cups/
+Nine of Cups,9,Cups,cards/nine-of-cups.png,https://divinate.app/tarot-card-meanings/nine-of-cups/
+Ten of Cups,10,Cups,cards/ten-of-cups.png,https://divinate.app/tarot-card-meanings/ten-of-cups/
+Page of Cups,11,Cups,cards/page-of-cups.png,https://divinate.app/tarot-card-meanings/page-of-cups/
+Knight of Cups,12,Cups,cards/knight-of-cups.png,https://divinate.app/tarot-card-meanings/knight-of-cups/
+Queen of Cups,13,Cups,cards/queen-of-cups.png,https://divinate.app/tarot-card-meanings/queen-of-cups/
+King of Cups,14,Cups,cards/king-of-cups.png,https://divinate.app/tarot-card-meanings/king-of-cups/
+Ace of Swords,1,Swords,cards/ace-of-swords.png,https://divinate.app/tarot-card-meanings/ace-of-swords/
+Two of Swords,2,Swords,cards/two-of-swords.png,https://divinate.app/tarot-card-meanings/two-of-swords/
+Three of Swords,3,Swords,cards/three-of-swords.png,https://divinate.app/tarot-card-meanings/three-of-swords/
+Four of Swords,4,Swords,cards/four-of-swords.png,https://divinate.app/tarot-card-meanings/four-of-swords/
+Five of Swords,5,Swords,cards/five-of-swords.png,https://divinate.app/tarot-card-meanings/five-of-swords/
+Six of Swords,6,Swords,cards/six-of-swords.png,https://divinate.app/tarot-card-meanings/six-of-swords/
+Seven of Swords,7,Swords,cards/seven-of-swords.png,https://divinate.app/tarot-card-meanings/seven-of-swords/
+Eight of Swords,8,Swords,cards/eight-of-swords.png,https://divinate.app/tarot-card-meanings/eight-of-swords/
+Nine of Swords,9,Swords,cards/nine-of-swords.png,https://divinate.app/tarot-card-meanings/nine-of-swords/
+Ten of Swords,10,Swords,cards/ten-of-swords.png,https://divinate.app/tarot-card-meanings/ten-of-swords/
+Page of Swords,11,Swords,cards/page-of-swords.png,https://divinate.app/tarot-card-meanings/page-of-swords/
+Knight of Swords,12,Swords,cards/knight-of-swords.png,https://divinate.app/tarot-card-meanings/knight-of-swords/
+Queen of Swords,13,Swords,cards/queen-of-swords.png,https://divinate.app/tarot-card-meanings/queen-of-swords/
+King of Swords,14,Swords,cards/king-of-swords.png,https://divinate.app/tarot-card-meanings/king-of-swords/
+Ace of Pentacles,1,Pentacles,cards/ace-of-pentacles.png,https://divinate.app/tarot-card-meanings/ace-of-pentacles/
+Two of Pentacles,2,Pentacles,cards/two-of-pentacles.png,https://divinate.app/tarot-card-meanings/two-of-pentacles/
+Three of Pentacles,3,Pentacles,cards/three-of-pentacles.png,https://divinate.app/tarot-card-meanings/three-of-pentacles/
+Four of Pentacles,4,Pentacles,cards/four-of-pentacles.png,https://divinate.app/tarot-card-meanings/four-of-pentacles/
+Five of Pentacles,5,Pentacles,cards/five-of-pentacles.png,https://divinate.app/tarot-card-meanings/five-of-pentacles/
+Six of Pentacles,6,Pentacles,cards/six-of-pentacles.png,https://divinate.app/tarot-card-meanings/six-of-pentacles/
+Seven of Pentacles,7,Pentacles,cards/seven-of-pentacles.png,https://divinate.app/tarot-card-meanings/seven-of-pentacles/
+Eight of Pentacles,8,Pentacles,cards/eight-of-pentacles.png,https://divinate.app/tarot-card-meanings/eight-of-pentacles/
+Nine of Pentacles,9,Pentacles,cards/nine-of-pentacles.png,https://divinate.app/tarot-card-meanings/nine-of-pentacles/
+Ten of Pentacles,10,Pentacles,cards/ten-of-pentacles.png,https://divinate.app/tarot-card-meanings/ten-of-pentacles/
+Page of Pentacles,11,Pentacles,cards/page-of-pentacles.png,https://divinate.app/tarot-card-meanings/page-of-pentacles/
+Knight of Pentacles,12,Pentacles,cards/knight-of-pentacles.png,https://divinate.app/tarot-card-meanings/knight-of-pentacles/
+Queen of Pentacles,13,Pentacles,cards/queen-of-pentacles.png,https://divinate.app/tarot-card-meanings/queen-of-pentacles/
+King of Pentacles,14,Pentacles,cards/king-of-pentacles.png,https://divinate.app/tarot-card-meanings/king-of-pentacles/
